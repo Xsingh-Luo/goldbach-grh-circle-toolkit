@@ -1,7 +1,7 @@
 {
   "id": "CentralPairFermatWindowKit",
   "kind": "lean",
-  "stage": "sieve",
+  "stage": "sieve-linnik",
   "summary": "Fermat's little theorem fills a residue window below the modulus, so a mid-third Fermat-window sum dominates the window base times the central Goldbach pair count; a pointwise pair-count threshold then squares into an N^3 inequality.",
   "path": "lean/GoldbachCircleToolkit/CentralPairFermatWindowKit.lean",
   "import": "GoldbachCircleToolkit.CentralPairFermatWindowKit",
